@@ -9,6 +9,8 @@ La adolescencia temprana es una etapa especialmente sensible a la aprobación so
 - **El ciberacoso se asocia con depresión** de forma consistente (mismo informe).
 - **El uso problemático va en aumento.** En Europa, el uso problemático de redes en adolescentes de 11, 13 y 15 años subió del 7% en 2018 al 11% en 2022; en 2022 fue 13% en niñas y 9% en niños ([OMS Europa](https://www.who.int/europe/news-room/25-09-2024-teens--screens-and-mental-health)).
 
+![Gráfico: uso problemático de redes en adolescentes europeos, 7% en 2018 y 11% en 2022; 13% en niñas y 9% en niños en 2022](../docs/graficos/uso-problematico-europa.png)
+
 ## Lo que es correlacional o tiene matices
 
 - **"Más de 3 horas al día duplica el riesgo."** Viene de un solo estudio longitudinal con 6.595 adolescentes de 12 a 15 años: el doble de riesgo de síntomas de depresión y ansiedad, no de diagnósticos (citado en el informe del Surgeon General).

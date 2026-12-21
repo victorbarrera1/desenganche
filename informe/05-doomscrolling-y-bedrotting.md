@@ -16,6 +16,10 @@ El doomscrolling ya tiene escala y estudios propios; el bedrotting es una tenden
 | Personas que se declaran adictas a su smartphone | 49% (13 a 71 años, 2022) | [Cadem](https://cadem.cl/wp-content/uploads/2022/08/Chile-que-viene-Smartphone-Mayo-2022_-VF.pdf) |
 | Escolares de la RM que usan el celular en clases | Subió de 72% (2017) a 87% (2022), muestra pequeña | [Leiva y Kimber 2024](https://www.redalyc.org/journal/5115/511581930021/511581930021.pdf) |
 
+![Gráfico: en Chile el 51% se distrae usando dispositivos en clases de matemáticas (OCDE 30%) y el 42% por compañeros (OCDE 25%)](../docs/graficos/distraccion-en-clases.png)
+
+![Gráfico: más de 45 horas semanales en redes a los 15 años en Chile, frente a 35 en el promedio OCDE](../docs/graficos/horas-en-redes.png)
+
 No hay estudios sólidos y representativos sobre uso problemático y rendimiento en universitarios chilenos, al menos ninguno que esta revisión haya encontrado. Esa falta de datos es en sí un hallazgo.
 
 ---

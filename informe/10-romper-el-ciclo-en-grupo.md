@@ -8,6 +8,8 @@ Para muchos estudiantes las redes son una trampa colectiva: nadie quiere quedars
 - **Acuerdos entre familias.** En el Reino Unido, el movimiento Smartphone Free Childhood reúne a padres de un mismo curso que se comprometen a no dar smartphone antes de los 14 ni redes antes de los 16; dice tener más de 180.000 compromisos firmados ([Parent Pact](https://www.smartphonefreechildhood.org/parent-pact)). Aún no hay datos de resultados.
 - **Estudiar acompañado.** Estudiar con otra persona presente ("body doubling") es popular pero casi no tiene investigación ([CHADD](https://chadd.org/adhd-news/adhd-news-adults/adhd-weekly-could-a-body-double-help-you-increase-your-productivity/)). Un grupo de estudio sin celulares es una idea razonable, no un método probado.
 
+![Gráfico: usuarios de TikTok piden 55 dólares por dejarlo solos, pero pagarían 24 para que todos lo dejen](../docs/graficos/trampa-colectiva.png)
+
 ## Ideas concretas para un curso o grupo de amigos
 
 *basadas en lo anterior, no probadas como paquete.*

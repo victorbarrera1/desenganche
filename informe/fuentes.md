@@ -15,7 +15,7 @@ Fuentes principales, abiertas y revisadas. Todas las demás están enlazadas jun
 
 ## Datos e informes
 
-- OCDE, nota de Chile PISA 2022: [oecd.org](https://www.oecd.org/publication/pisa-2022-results/webbooks/dynamic/pisa-country-notes/d038b73d/pdf/chile.pdf)
+- OCDE, nota de Chile PISA 2022: [oecd.org](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html)
 - OMS Europa, estudio HBSC sobre uso problemático de redes (2024)
 - Termómetro de Salud Mental ACHS-UC, ronda 12 (octubre 2026), vía The Clinic
 - eSafety Australia sobre la prohibición de redes a menores de 16, vía ABC (diciembre 2026)

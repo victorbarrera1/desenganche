@@ -1,0 +1,39 @@
+name: PDF
+
+on:
+  push:
+    branches: [main, develop]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  construir:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar pandoc y fuentes
+        run: sudo apt-get update && sudo apt-get install -y pandoc fonts-inter fonts-dejavu-core
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Regenerar gráficos y revisar que coincidan con los datos
+        run: |
+          python3 scripts/graficos.py
+          git diff --stat -- docs/graficos
+      - name: Construir el PDF
+        run: python3 scripts/construir_pdf.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desenganche-pdf
+          path: dist/desenganche.pdf
+      - name: Adjuntar el PDF a la versión
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/desenganche.pdf

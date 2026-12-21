@@ -11,9 +11,9 @@ El doomscrolling ya tiene escala y estudios propios; el bedrotting es una tenden
 | Dato de Chile | Cifra | Fuente |
 |---|---|---|
 | Horas semanales en redes declaradas por adolescentes de 15 años | Más de 45, la más alta de la OCDE (promedio 35). Las actividades pueden traslaparse. Cifra tomada de la prensa que cita a la OCDE; no se pudo leer en el informe original | [24horas sobre el informe OCDE](https://www.24horas.cl/tendencias/redes-sociales/chile-lidera-en-la-ocde-el-alarmante-tiempo-que-jovenes-pasan-en-redes-sociales) |
-| Estudiantes de 15 años que se distraen con dispositivos en clases de matemáticas | 51% (OCDE: 30%) | [PISA 2022, nota Chile](https://www.oecd.org/publication/pisa-2022-results/webbooks/dynamic/pisa-country-notes/d038b73d/pdf/chile.pdf) |
-| Estudiantes que se distraen por compañeros con dispositivos | 42% (OCDE: 25%) | [PISA 2022, nota Chile](https://www.oecd.org/publication/pisa-2022-results/webbooks/dynamic/pisa-country-notes/d038b73d/pdf/chile.pdf) |
-| Personas que se declaran adictas a su smartphone | 49% (13 a 71 años, 2022) | [Cadem](https://cadem.cl/wp-content/uploads/2022/08/Chile-que-viene-Smartphone-Mayo-2022_-VF.pdf) |
+| Estudiantes de 15 años que se distraen con dispositivos en clases de matemáticas | 51% (OCDE: 30%) | [PISA 2022, nota Chile](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html) |
+| Estudiantes que se distraen por compañeros con dispositivos | 42% (OCDE: 25%) | [PISA 2022, nota Chile](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chile_d038b73d-en.html) |
+| Personas que se declaran adictas a su smartphone | 49% (13 a 71 años, mayo de 2022) | Cadem, "El Chile que viene: Smartphone", mayo de 2022. El PDF ya no está disponible en el sitio de Cadem |
 | Escolares de la RM que usan el celular en clases | Subió de 72% (2017) a 87% (2022), muestra pequeña | [Leiva y Kimber 2024](https://www.redalyc.org/journal/5115/511581930021/511581930021.pdf) |
 
 ![Gráfico: en Chile el 51% se distrae usando dispositivos en clases de matemáticas (OCDE 30%) y el 42% por compañeros (OCDE 25%)](../docs/graficos/distraccion-en-clases.png)

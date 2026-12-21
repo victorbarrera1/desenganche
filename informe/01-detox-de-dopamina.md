@@ -17,6 +17,8 @@ El "detox de dopamina" nació en 2019 como una técnica conductual seria, y en i
 | "Tengo adicción a TikTok" como diagnóstico | No existe como diagnóstico oficial. La OMS reconoce el trastorno por videojuegos, no por redes ([OMS](https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder); [APA](https://www.psychiatry.org/Patients-Families/Internet-Gaming)). El uso problemático sí es real y medible | `MATIZ` |
 | "Limitar redes ayuda" | Sí, con efecto pequeño y en ensayos de 1 a 3 semanas | `EVIDENCIA MODERADA` |
 
+![Tres mitos frecuentes y lo que muestra la evidencia](../docs/mitos-vs-evidencia.png)
+
 ---
 
 → Sigue con [Videos cortos (TikTok, Reels), atención, memoria y estudio](02-video-corto-y-atencion.md)

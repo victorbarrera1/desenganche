@@ -1,0 +1,4 @@
+# Para regenerar gráficos, ilustraciones, vista previa y PDF.
+matplotlib>=3.8
+pillow>=10.0
+typst>=0.11

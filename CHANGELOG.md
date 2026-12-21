@@ -4,6 +4,14 @@ Todos los cambios importantes del informe quedan aquí. El formato sigue [Keep a
 
 ## [Sin publicar]
 
+## [0.1.1] - 2026-12-21
+
+### Corregido
+
+- El enlace a la nota de Chile de PISA 2022 apunta a la página actual de la OCDE.
+- El enlace de UCL sobre formación de hábitos apunta a su nota de prensa vigente.
+- El estudio de Cadem de 2022 se cita sin enlace, porque el PDF ya no está en su sitio.
+
 ## [0.1.0] - 2026-12-21
 
 Primera versión del informe.
@@ -25,5 +33,6 @@ Primera versión del informe.
 - El experimento de la trampa colectiva tuvo unos 970 universitarios, no 1.000, y se precisó qué mide el 60%.
 - La correlación de −0,12 de Hsieh (2025) mide la frecuencia de uso del smartphone, no el uso problemático.
 
-[Sin publicar]: https://github.com/victorbarrera1/desenganche/compare/v0.1.0...HEAD
+[Sin publicar]: https://github.com/victorbarrera1/desenganche/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/victorbarrera1/desenganche/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/victorbarrera1/desenganche/releases/tag/v0.1.0

@@ -4,6 +4,12 @@ Todos los cambios importantes del informe quedan aquí. El formato sigue [Keep a
 
 ## [Sin publicar]
 
+## [0.1.2] - 2026-12-21
+
+### Corregido
+
+- El enlace sobre formación de hábitos apunta a la entrevista a Pippa Lally en la Universidad de Surrey, porque las páginas de UCL ya no existen.
+
 ## [0.1.1] - 2026-12-21
 
 ### Corregido
@@ -33,6 +39,7 @@ Primera versión del informe.
 - El experimento de la trampa colectiva tuvo unos 970 universitarios, no 1.000, y se precisó qué mide el 60%.
 - La correlación de −0,12 de Hsieh (2025) mide la frecuencia de uso del smartphone, no el uso problemático.
 
-[Sin publicar]: https://github.com/victorbarrera1/desenganche/compare/v0.1.1...HEAD
+[Sin publicar]: https://github.com/victorbarrera1/desenganche/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/victorbarrera1/desenganche/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/victorbarrera1/desenganche/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/victorbarrera1/desenganche/releases/tag/v0.1.0

@@ -10,6 +10,8 @@ Dormir es probablemente la palanca más subestimada: los universitarios duermen 
 - **El celular en la cama.** En 125.198 niños y adolescentes, usar un dispositivo a la hora de dormir se asoció con más del doble de probabilidad de dormir poco (OR 2,17), y solo tenerlo en la pieza también se asoció (OR 1,79) ([Carter y otros, JAMA Pediatrics 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5380441)). Evidencia de calidad baja, mayormente transversal.
 - **Procrastinar la hora de dormir** es no acostarse a la hora que uno quería sin que nada externo lo impida, y predice dormir poco ([Kroese y otros 2014](https://public-pages-files-2025.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00611/text)). La "procrastinación vengativa" (quedarse despierto para recuperar tiempo propio) es un término popular, no clínico.
 
+![Gráfico: se recomiendan 7 a 9 horas; los universitarios de primer año durmieron en promedio 6 h 37 min](../docs/graficos/sueno-universitarios.png)
+
 ## Mitos a evitar
 
 - `MITO` **"El modo nocturno o el filtro de luz azul lo arregla."** En 167 jóvenes de 18 a 24 años, usar Night Shift no dio mejor sueño que no usarlo; los autores apuntan a que el contenido y la actividad mental también importan ([BYU, Sleep Health 2021](https://www.eurekalert.org/news-releases/642949)). Una revisión Cochrane dice que no se sabe si los lentes con filtro azul mejoran el sueño ([Cochrane](https://pubmed.ncbi.nlm.nih.gov/37593770/)).

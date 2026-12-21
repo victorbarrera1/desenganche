@@ -13,6 +13,8 @@ Los dos métodos con mejor evidencia son ponerse a prueba sin mirar los apuntes 
 | Pausas fijas tipo Pomodoro | Por ejemplo 25 minutos y 5 de pausa | Mixta: menos fatiga en un estudio ([Biwer y otros 2023](https://cris.maastrichtuniversity.nl/en/publications/understanding-effort-regulation-comparing-pomodoro-breaks-and-sel)), sin diferencia en otro ([Smits y otros 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/)) |
 | "Empieza solo 5 minutos" | Achicar la tarea para arrancar | Débil e indirecta: tiene sentido con lo que predice la procrastinación, pero no hay ensayos directos |
 
+![Gráfico de tamaños de efecto: planes si-entonces d = 0,65; terapia cognitivo-conductual g = 0,55; ponerse a prueba g = 0,50; mezclar ejercicios g = 0,34; limitar redes g = 0,28](../docs/graficos/tamanos-de-efecto.png)
+
 ## Plan de inicio en 5 pasos
 
 1. Escribe uno o dos planes "si-entonces" con hora, lugar y la primera acción concreta.

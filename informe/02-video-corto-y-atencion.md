@@ -9,6 +9,8 @@ El uso intenso de video corto se asocia con peor atención y autocontrol, pero l
 - **No existe la multitarea.** El cerebro alterna entre tareas, y cada cambio cuesta. Leer mientras se chatea tomó cerca de 1,66 veces más tiempo para lograr la misma comprensión ([Kirschner y De Bruyckere 2017](https://www.gwern.net/doc/psychology/2017-kirschner.pdf)). En un experimento, quienes hacían multitarea en el laptop durante la clase rindieron peor, y también quienes tenían al lado a alguien haciéndolo ([Sana, Weston y Cepeda 2013](https://www.yorku.ca/ncepeda/laptopFAQ.html)).
 - **Cambiamos de foco más seguido.** Gloria Mark (UC Irvine) midió que el tiempo frente a una pantalla antes de cambiar bajó de unos 2,5 minutos en 2004 a unos 47 segundos en años recientes ([University of California](https://www.universityofcalifornia.edu/news/cant-pay-attention-youre-not-alone)). Son trabajadores de oficina y mide cambios de pantalla, no capacidad de atención.
 
+![Gráfico de barras: correlación entre uso de video corto y control inhibitorio (r = −0,41), atención (r = −0,38) y salud mental (r = −0,21)](../docs/graficos/video-corto-correlaciones.png)
+
 ## Mitos a evitar
 
 - `MITO` **"Tenemos 8 segundos de atención, menos que un pez dorado."** Falso. Sale de un informe de marketing de Microsoft Canadá (2015) que citaba un sitio sin fuente. Investigadores que miden atención hace décadas la describen como estable ([análisis del mito](https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-09/Goldfish_MythBusting.pdf)).

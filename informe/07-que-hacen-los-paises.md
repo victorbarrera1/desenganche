@@ -18,6 +18,8 @@ Chile ya prohíbe los celulares en los colegios desde 2026 y discute un límite 
 - **Reino Unido.** En 30 colegios, los alumnos con prohibición usaban el celular 30 minutos menos en la escuela pero lo compensaban afuera, y no hubo diferencias en bienestar ni notas. Más uso total sí se asoció con peor salud mental, sueño y notas ([Goodyear y otros, Lancet Regional Health Europe 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11850730/)).
 - **Resultados positivos.** En Inglaterra los puntajes subieron tras las prohibiciones, sobre todo en los alumnos de menor rendimiento ([Beland y Murphy, LSE](https://researchonline.lse.ac.uk/id/eprint/62574)). En Noruega bajaron las consultas por síntomas psicológicos en niñas y el bullying ([Abrahamsson, NHH](https://econpapers.repec.org/paper/hhsnhheco/2024_5f001.htm)).
 
+![Gráfico: en EE. UU. el uso del celular en clases bajó de 61% a 13% con bolsas con candado; en Australia los menores de 16 en redes restringidas bajaron solo de 86% a 81%](../docs/graficos/politicas-resultados.png)
+
 **Lo que no se sabe.** No hay evaluación publicada de la ley chilena; el Mineduc debe informar sus efectos al Congreso en marzo de 2030. Tampoco se sabe cómo verificar la edad de forma eficaz sin dañar la privacidad. La lección más defendible: las prohibiciones ayudan a sacar el celular de la sala, pero no reemplazan cambiar hábitos en la casa y en el grupo.
 
 ---

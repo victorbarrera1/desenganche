@@ -25,7 +25,7 @@ Los dos métodos con mejor evidencia son ponerse a prueba sin mirar los apuntes 
 
 ## Mitos a evitar
 
-- `MITO` **"Un hábito se forma en 21 días."** En un estudio de seguimiento, la mediana fue 66 días, con un rango de 18 a 254, y fallar un día no arruinó el proceso ([Lally y otros 2010](https://core.ac.uk/download/70653523.pdf); [UCL](https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit)).
+- `MITO` **"Un hábito se forma en 21 días."** En un estudio de seguimiento, la mediana fue 66 días, con un rango de 18 a 254, y fallar un día no arruinó el proceso ([Lally y otros 2010](https://core.ac.uk/download/70653523.pdf); [Universidad de Surrey](https://www.surrey.ac.uk/news/does-it-really-take-66-days-form-habit-we-asked-expert-dr-pippa-lally)).
 - `MITO` **"Subrayar y releer es estudiar."** Son técnicas de baja utilidad, y releer da una falsa sensación de saber ([Roediger y Karpicke 2006](https://pubmed.ncbi.nlm.nih.gov/16507066/)).
 - `MITO` **"Hay que estudiar según tu estilo de aprendizaje (visual, auditivo)."** No hay evidencia suficiente para usarlo ([Pashler y otros 2008](https://pubmed.ncbi.nlm.nih.gov/26162104/)).
 

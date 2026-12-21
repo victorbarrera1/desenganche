@@ -18,7 +18,7 @@ Antes de publicar, las cifras que más se repiten se volvieron a leer en la fuen
 
 | Cifra | Fuente revisada | Resultado |
 |---|---|---|
-| 51% de los estudiantes chilenos de 15 años se distrae con dispositivos en matemáticas (OCDE: 30%); 42% por compañeros (OCDE: 25%) | Nota de Chile, PISA 2022 | Coincide |
+| 51% de los estudiantes chilenos de 15 años se distrae con dispositivos en matemáticas (OCDE: 30%); 42% por compañeros (OCDE: 25%) | Nota de Chile, PISA 2022 (versión PDF) | Coincide. El PDF cambió de dirección en el sitio de la OCDE, así que el enlace apunta a la página de la nota |
 | Más de 45 horas semanales en redes a los 15 años (OCDE: 35) | 24horas, que cita el informe OCDE "Growing up in the social media age" | Coincide con la nota de prensa; no se pudo leer en el informe original |
 | 71 estudios, 98.299 personas; r = −0,38 atención, −0,41 control inhibitorio, −0,21 salud mental | Resumen del meta-análisis en Psychological Bulletin 2025 | Coincide |
 | 10 ensayos, 1.491 personas, g = 0,28 al limitar redes; abstinencia sin efecto claro | May, Malouff y Meynadier 2025 | Coincide; se corrigió el nombre de los autores y se agregó el valor ajustado (g = 0,25) |
@@ -31,6 +31,7 @@ Antes de publicar, las cifras que más se repiten se volvieron a leer en la fuen
 | 45 estudios, r = −0,12 entre celular y rendimiento | Hsieh 2025 | Coincide; se corrigió que la cifra mide frecuencia de uso, no uso problemático |
 | 16,2% con síntomas moderados o severos de depresión; 23% bajo 30 años | The Clinic sobre el Termómetro ACHS-UC, ronda 12 | Coincide con la nota de prensa |
 | 4,7 millones de cuentas desactivadas; 86% antes y 81% en marzo de 2026 | ABC, 6 de diciembre de 2026 | Coincide |
+| 49% se declara adicto a su smartphone (13 a 71 años) | Cadem, "El Chile que viene: Smartphone", mayo de 2022 | Coincide; el PDF ya no está en el sitio de Cadem, así que se cita sin enlace |
 
 ## Límites
 
